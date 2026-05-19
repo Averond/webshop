@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaptopShop - Productenlijst</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .filters {
+      padding: 30px 20px 10px 20px;
+    }
+
+    .filters h2 {
+      margin-bottom: 20px;
+    }
+
+    .filter-options {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-bottom: 30px;
+      font-size: 20px;
+    }
+
+    .filter-options label {
+      cursor: pointer;
+    }
+
+    .filter-options input {
+      margin-right: 10px;
+      width: 18px;
+      height: 18px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .cart-top-link {
+      padding: 0 20px 20px 20px;
+    }
+
+    .cart-top-link a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <h2>LaptopShop</h2>
+
+      <ul>
+        <li><a href="webshop.html">Home</a></li>
+        <li><a href="webshop2.html">Producten</a></li>
+        <li><a href="shoppingcart.html">Winkelmandje</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>De beste laptops voor school en thuis</h1>
+    <p>Laptops voor kinderen en voor oudere gebruikers</p>
+    <a href="shoppingcart.html">
+      <button>Bekijk Winkelmandje</button>
+    </a>
+  </section>
+
+  <section class="filters">
+    <h2>Filter producten</h2>
+
+    <div class="filter-options">
+      <label>
+        <input type="checkbox" value="laptops">
+        Laptops
+      </label>
+
+      <label>
+        <input type="checkbox" value="accessoires">
+        Accessoires
+      </label>
+
+      <label>
+        <input type="checkbox" value="school">
+        School
+      </label>
+    </div>
+  </section>
+
+  <div class="cart-top-link">
+    <a href="shoppingcart.html">
+      <button>Ga naar winkelmandje</button>
+    </a>
+  </div>
+
+  <section class="products">
+
+    <article data-category="laptops school"
+             data-name="School Laptop"
+             data-price="499.99"
+             data-image="laptop1.jpg">
+      <img src="laptop1.jpg" alt="school laptop">
+      <h3>School Laptop</h3>
+      <p>Perfect voor school en internet.</p>
+      <p>€ 499,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="laptops"
+             data-name="Gaming Laptop"
+             data-price="999.99"
+             data-image="laptop2.jpg">
+      <img src="laptop2.jpg" alt="gaming laptop">
+      <h3>Gaming Laptop</h3>
+      <p>Snel en krachtig voor games.</p>
+      <p>€ 999,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="laptops school"
+             data-name="Chromebook"
+             data-price="299.99"
+             data-image="laptop3.jpg">
+      <img src="laptop3.jpg" alt="chromebook">
+      <h3>Chromebook</h3>
+      <p>Licht en makkelijk voor school.</p>
+      <p>€ 299,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="accessoires school"
+             data-name="Laptop Rugzak"
+             data-price="49.99"
+             data-image="laptop4.jpg">
+      <img src="laptop4.jpg" alt="laptop rugzak">
+      <h3>Laptop Rugzak</h3>
+      <p>Neem je laptop veilig mee.</p>
+      <p>€ 49,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="accessoires"
+             data-name="Draadloze Muis"
+             data-price="24.99"
+             data-image="laptop5.jpg">
+      <img src="laptop5.jpg" alt="draadloze muis">
+      <h3>Draadloze Muis</h3>
+      <p>Werken zonder kabels.</p>
+      <p>€ 24,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="accessoires"
+             data-name="Laptop Toetsenbord"
+             data-price="39.99"
+             data-image="laptop6.jpg">
+      <img src="laptop6.jpg" alt="toetsenbord">
+      <h3>Laptop Toetsenbord</h3>
+      <p>Comfortabel typen.</p>
+      <p>€ 39,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="accessoires"
+             data-name="Laptop Hoes"
+             data-price="19.99"
+             data-image="laptop7.jpg">
+      <img src="laptop7.jpg" alt="laptop hoes">
+      <h3>Laptop Hoes</h3>
+      <p>Bescherm je laptop.</p>
+      <p>€ 19,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+    <article data-category="accessoires"
+             data-name="USB-C Hub"
+             data-price="29.99"
+             data-image="laptop8.jpg">
+      <img src="laptop8.jpg" alt="usb hub">
+      <h3>USB-C Hub</h3>
+      <p>Meer aansluitingen.</p>
+      <p>€ 29,99</p>
+      <button class="add-to-cart">Toevoegen aan winkelmandje</button>
+    </article>
+
+  </section>
+
+  <footer>
+    <p>Contact: info@laptopshop.nl</p>
+  </footer>
+
+  <script>
+    const checkboxes = document.querySelectorAll('.filter-options input');
+    const producten = document.querySelectorAll('.products article');
+    const addToCartButtons = document.querySelectorAll('.add-to-cart');
+
+    checkboxes.forEach(function(checkbox) {
+      checkbox.addEventListener('change', filterProducten);
+    });
+
+    function filterProducten() {
+      const geselecteerdeFilters = [];
+
+      checkboxes.forEach(function(checkbox) {
+        if (checkbox.checked) {
+          geselecteerdeFilters.push(checkbox.value);
+        }
+      });
+
+      producten.forEach(function(product) {
+        const categorieen = product.dataset.category.split(" ");
+
+        if (geselecteerdeFilters.length === 0) {
+          product.classList.remove("hidden");
+          return;
+        }
+
+        const zichtbaar = geselecteerdeFilters.some(function(filter) {
+          return categorieen.includes(filter);
+        });
+
+        if (zichtbaar) {
+          product.classList.remove("hidden");
+        } else {
+          product.classList.add("hidden");
+        }
+      });
+    }
+
+    function haalCartOp() {
+      const opgeslagenCart = localStorage.getItem("shoppingCart");
+
+      if (opgeslagenCart) {
+        return JSON.parse(opgeslagenCart);
+      } else {
+        return [];
+      }
+    }
+
+    function slaCartOp(cart) {
+      localStorage.setItem("shoppingCart", JSON.stringify(cart));
+    }
+
+    function voegToeAanCart(product) {
+      const cart = haalCartOp();
+
+      const bestaandProduct = cart.find(function(item) {
+        return item.name === product.name;
+      });
+
+      if (bestaandProduct) {
+        bestaandProduct.quantity += 1;
+      } else {
+        cart.push(product);
+      }
+
+      slaCartOp(cart);
+      alert(product.name + " is toegevoegd aan je winkelmandje.");
+    }
+
+    addToCartButtons.forEach(function(button) {
+      button.addEventListener('click', function() {
+        const article = button.parentElement;
+
+        const product = {
+          name: article.dataset.name,
+          price: Number(article.dataset.price),
+          image: article.dataset.image,
+          quantity: 1
+        };
+
+        voegToeAanCart(product);
+      });
+    });
+  </script>
+
+</body>
+</html>
